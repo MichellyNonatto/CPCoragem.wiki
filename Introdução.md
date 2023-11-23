@@ -18,8 +18,7 @@ Este projeto visa otimizar a gestão operacional e administrativa de estabelecim
 
 - [@MarceloHribeiro](https://github.com/MarceloHribeiro)
 - [@Bea-Querubim](https://github.com/Bea-Querubim)
- 
-## Apêndice
+
 
 
 
