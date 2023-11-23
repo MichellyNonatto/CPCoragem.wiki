@@ -1,5 +1,3 @@
-
-
 # Creche Pet    |   Coragem
 
 > Desenvolvimento de um Sistema de Administração de Serviços especializado para atender às necessidades específicas da área de creche pet. 
